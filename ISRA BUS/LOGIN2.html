@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>IU Bus Tracker</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f0f1;
+}
+
+.container {
+    display: flex;
+    min-height: 92vh;
+}
+
+.left {
+    width: 57%;
+    position: relative;
+    overflow: hidden;
+    color: white;
+    background-image: url("israbuses.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.wave-top {
+    position: absolute;
+    width: 500px;
+    height: 300px;
+    top: -170px;
+    left: -130px;
+    background-color: #7a1c22;
+    border-radius: 50%;
+}
+
+.wave-side {
+    position: absolute;
+    width: 140px;
+    height: 120%;
+    top: -10%;
+    right: -70px;
+    background-color: #f2f0f1;
+    border-radius: 50%;
+    box-shadow: -25px 0 0 #7a1c22;
+    z-index: 1;
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 40px;
+}
+
+.logo h2, .logo p {
+    margin: 5px 0;
+}
+
+.text {
+    position: relative;
+    background-color: rgba(122, 28, 34, 0.85);
+    padding: 20px 40px;
+}
+
+.text h1 {
+    font-size: 40px;
+    font-weight: normal;
+}
+
+.right {
+    width: 43%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.top {
+    align-self: flex-end;
+    margin: 8px 30px 8px 0;
+    color: #444444;
+}
+
+.card {
+    background-color: white;
+    width: 80%;
+    max-width: 420px;
+    padding: 10px 30px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px #cccccc;
+    text-align: center;
+}
+
+.title span {
+    color: #7a1c22;
+}
+
+.field, .btn {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+    font-size: 16px;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.options a {
+    color: #7a1c22;
+    text-decoration: none;
+}
+
+.btn {
+    background-color: #7a1c22;
+    color: white;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #5f141a;
+}
+
+.small {
+    color: gray;
+    border-top: 1px solid #dddddd;
+    padding-top: 15px;
+}
+
+.footer {
+    padding: 8px 40px;
+    color: gray;
+    border-top: 1px solid #dddddd;
+}
+</style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="left">
+            <div class="wave-top"></div>
+            <div class="wave-side"></div>
+
+            <div class="logo">
+                <h2>IU | جامعة الإسراء</h2>
+                <p>Al-Isra University</p>
+            </div>
+
+            <div class="text">
+                <h1>Your Campus Ride,<br><b>Tracked.</b></h1>
+                <p>Track your university bus in real-time and never miss your ride.</p>
+            </div>
+        </div>
+
+        <div class="right">
+            <p class="top">IU Bus Tracker 🚌</p>
+
+            <div class="card">
+                <h1 class="title">🚌<br><span>IU</span> BUS</h1>
+                <p>Al-Isra University</p>
+
+                <h2>Welcome Back!</h2>
+                <p>Sign in to track your university bus</p>
+
+                <form>
+                    <input class="field" type="text" placeholder="University ID" required>
+                    <input class="field" type="password" placeholder="Password" required>
+
+                    <div class="options">
+                        <label><input type="checkbox"> Remember me</label>
+                        <a href="#">Forgot password?</a>
+                    </div>
+
+                    <input class="btn" type="submit" value="Sign In →">
+                </form>
+
+                <p class="small">Al-Isra University<br>Transportation System</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">Real-Time • Reliable • Safe</div>
+
+</body>
+</html>
